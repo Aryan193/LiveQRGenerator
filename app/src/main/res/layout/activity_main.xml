@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:background="@drawable/background"
+    android:orientation="vertical"
+    android:padding="20dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/baloo_paaji"
+        android:text="@string/qr_generator"
+        android:layout_gravity="center_horizontal"
+        android:textColor="@color/white"
+        android:textSize="48sp"/>
+
+    <ImageView
+        android:id="@+id/ivQR"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="25dp"
+        android:contentDescription="@string/qr_preview"
+        android:scaleType="centerInside" />
+
+    <EditText
+        android:id="@+id/etText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/rounded_corners_white"
+        android:hint="@string/type_something"
+        android:maxLines="5"
+        android:minLines="2"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="#817E7E"
+        android:textSize="16sp"
+        android:layout_gravity="center_horizontal"/>
+
+
+    <ImageButton
+        android:id="@+id/btnSave"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="50dp"
+        android:background="#00000000"
+        android:padding="10dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@drawable/download_button" />
+
+</LinearLayout>

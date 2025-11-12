@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qr_generator">QR Generator</string>
+    <string name="qr_preview">QR Preview</string>
+    <string name="type_something">Type something...</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+</resources>
